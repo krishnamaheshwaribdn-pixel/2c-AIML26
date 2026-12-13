@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Pattern</title>
+</head>
+<body>
+    <script>
+        let pattern = "";
+
+        for (let row = 1; row <= 5; row++) {
+            for (let column = 1; column <= row; column++) {
+                pattern += column + " ";
+            }
+            pattern += "\n";
+        }
+
+        console.log(pattern);
+        document.write(pattern.replace(/\n/g, "<br>"));
+    </script>
+</body>
+</html>
