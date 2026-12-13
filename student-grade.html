@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade</title>
+</head>
+<body>
+    <script>
+        const student = {
+            name: "Aarav",
+            rollNumber: 101,
+            marks: [82, 76, 90, 88],
+
+            getAverage() {
+                const total = this.marks.reduce((sum, mark) => sum + mark, 0);
+                return total / this.marks.length;
+            },
+
+            getGrade() {
+                const average = this.getAverage();
+                if (average >= 90) return "A";
+                if (average >= 80) return "B";
+                if (average >= 70) return "C";
+                if (average >= 60) return "D";
+                return "F";
+            }
+        };
+
+        console.log("Name:", student.name);
+        console.log("Roll number:", student.rollNumber);
+        console.log("Average:", student.getAverage());
+        console.log("Grade:", student.getGrade());
+    </script>
+</body>
+</html>
