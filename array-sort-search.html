@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Sort and Search</title>
+</head>
+<body>
+    <script>
+        const scores = [72, 95, 68, 88, 74];
+        const sortedScores = [...scores].sort((a, b) => b - a);
+        const highestScore = sortedScores[0];
+        const searchIndex = scores.indexOf(88);
+
+        console.log("Scores:", scores);
+        console.log("Highest score:", highestScore);
+        console.log("Index of 88:", searchIndex);
+    </script>
+</body>
+</html>
