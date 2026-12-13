@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Salary</title>
+</head>
+<body>
+    <script>
+        class Employee {
+            constructor(name, basicSalary) {
+                this.name = name;
+                this.basicSalary = basicSalary;
+            }
+
+            calculateNetSalary() {
+                const allowance = this.basicSalary * 0.20;
+                const deduction = this.basicSalary * 0.10;
+                return this.basicSalary + allowance - deduction;
+            }
+
+            displayDetails() {
+                console.log("Employee:", this.name);
+                console.log("Basic salary:", this.basicSalary);
+                console.log("Net salary:", this.calculateNetSalary());
+            }
+        }
+
+        const employee = new Employee("Priya", 30000);
+        employee.displayDetails();
+    </script>
+</body>
+</html>
