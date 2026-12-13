@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Map and Filter</title>
+</head>
+<body>
+    <script>
+        const numbers = [12, 7, 25, 4, 18, 9];
+        const evenNumbers = numbers.filter(number => number % 2 === 0);
+        const doubledNumbers = evenNumbers.map(number => number * 2);
+
+        console.log("Original numbers:", numbers);
+        console.log("Even numbers:", evenNumbers);
+        console.log("Doubled even numbers:", doubledNumbers);
+    </script>
+</body>
+</html>
